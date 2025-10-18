@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dashboard</title>
+</head>
+
+<body>
+    <h2>📈 Spending Trends</h2>
+    {% if chart %}
+    {{ chart|safe }}
+    {% else %}
+    <p>No data found for that category and date range.</p>
+    {% endif %}
+    <br><a href="/">🔙 Back</a>
+</body>
+
+</html>

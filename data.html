@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Data Dashboard</title>
+</head>
+
+<body>
+    <h2>📊 Filter Spending Data</h2>
+    <form action="/dashboard" method="post">
+        <label>Category:</label>
+        <select name="category">
+            {% for cat in categories %}
+            <option value="{{ cat }}">{{ cat }}</option>
+            {% endfor %}
+        </select><br><br>
+
+        <label>Start Date:</label>
+        <input type="date" name="start_date" required><br><br>
+
+        <label>End Date:</label>
+        <input type="date" name="end_date" required><br><br>
+
+        <input type="submit" value="Generate Chart">
+    </form>
+</body>
+
+</html>
